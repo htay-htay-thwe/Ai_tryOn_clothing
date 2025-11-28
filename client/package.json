@@ -1,0 +1,22 @@
+{
+  "name": "cloth-startup-client",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@mediapipe/pose": "0.5.1675469404",
+    "@mediapipe/camera_utils": "0.3.1675466862",
+    "@mediapipe/selfie_segmentation": "0.1.1675465747",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "vite": "^5.1.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
